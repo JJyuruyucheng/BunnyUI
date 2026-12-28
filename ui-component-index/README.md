@@ -650,3 +650,12 @@ https://x.com/maxinspo/status/2136057735317733417
 （旅行海报骨架+初春清新：晴空蓝奶油白渐变、嫩芽绿陆地、嫩草绿/
 樱花粉/杏桃粉/晴空蓝、线描新芽）；省名淡化、点亮微光；无南海诸岛
 放大框但九段线完整；拖拽禁用文本选中。边界数据阿里 DataV 下载本地托管。
+
+## 日期选择 date-picker / 时间选择 time-picker（2026-12-28 收录）
+- date-picker：触发器点开月历浮层，切月、单日/范围、今天/明天/下周一快捷、
+  区间高亮回填。实现 = @daypicker/react（v10 新包名）+ @floating-ui/react 浮层，
+  mode single/range、selected/onSelect、disabled、中文 locale。
+- time-picker：触发器点开时/分双列滚轮（居中高亮、上下渐隐）+ 步进器微调 +
+  现在/09:00/18:30 快捷，24 小时制；value/onChange、minuteStep、min/max。
+  移动端优先原生 input type=time 兜底。
+两者的真交互展示在组件库 Space「输入与选择」组，服务器版 https://113.45.43.119/ui/

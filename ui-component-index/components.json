@@ -290,6 +290,24 @@
         "默认 CARTO 底图有额度与署名要求，生产看条款",
         "不要手写 map.tsx 用 CLI 装"
       ]
+    },
+    {
+      "name": "date-picker",
+      "title": "日期选择",
+      "scenario": "选单日/日期范围、快捷日期",
+      "based_on": "@daypicker/react + @floating-ui/react",
+      "install": "npm install @daypicker/react @floating-ui/react",
+      "usage": "触发器(日历图标+已选日期)点开月历浮层;mode single/range;selected/onSelect;disabled 过去日期;locale 中文;快捷 今天/明天/下周一;范围回填如 1月2日→1月5日·3晚",
+      "notes": "react-day-picker v10 包名 @daypicker/react;浮层定位用 floating-ui"
+    },
+    {
+      "name": "time-picker",
+      "title": "时间选择",
+      "scenario": "选时分、24小时制、快捷时间",
+      "based_on": "原生 input type=time 兜底 + 滚轮列自组精致版",
+      "install": "无重依赖;精致版自组滚轮列",
+      "usage": "触发器(时钟图标+HH:mm)点开时/分双列滚轮居中高亮上下渐隐;步进器微调;快捷 现在/09:00/18:30;value/onChange,minuteStep,min/max",
+      "notes": "移动端优先原生 input type=time"
     }
   ],
   "sources": [
