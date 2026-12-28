@@ -362,5 +362,36 @@
       "use_when": "动效打磨（sonner 作者的 design engineering skills）",
       "install": "npx skills@latest add emilkowalski/skills"
     }
+  ],
+  "custom_modules": [
+    {
+      "name": "footprint-map",
+      "title": "足迹地图模块（朝夕定版）",
+      "scenario": "中国省市两级足迹点亮、全屏大屏展示、情侣/旅行打卡地图",
+      "reference": "../chaoxi-cycle-footprint/demo-v3.html",
+      "spec": "../chaoxi-cycle-footprint/INTEGRATION.md",
+      "themes": [
+        "海报·初春(默认)",
+        "初春郊游",
+        "简约高级",
+        "旅行海报",
+        "原版"
+      ],
+      "features": [
+        "452市级边界全国直接可见无下钻",
+        "四色状态:一起去过/想去/她去过/我去过",
+        "省份进度比例标注",
+        "滚轮缩放拖拽平移双击放大到省",
+        "城市搜索定位",
+        "左右玻璃面板各自独立收起",
+        "省份标签区内部滚动细滚轴随主题",
+        "回忆卡日期+一句话",
+        "全屏按钮",
+        "拖拽禁用文本选中防灰蒙版",
+        "无南海诸岛放大框,主图九段线完整"
+      ],
+      "data": "阿里 DataV GeoAtlas 边界,下载本地托管,勿裁剪",
+      "reuse": "照 demo-v3.html 足迹页实现视觉与交互,示例数据换真实后端;主题CSS变量整套切换"
+    }
   ]
 }
