@@ -1,0 +1,25 @@
+# UI 组件索引库（给 AI 读的入口）
+
+> 用途：做 React 界面时先查本索引选现成组件，不要从零手搓；
+> 做界面前按场景装一个去 AI 味设计 skill，交付前自查。
+
+## 文件
+- README.md — 长文版索引：场景选型表、11 个组件各自的安装命令、
+  最小调用代码、关键 API、坑；10 个设计 skill 的用途与安装命令。
+- components.json — 结构化版：components[]（11 个组件）、
+  design_skills[]（10 个）、sources[]（参考帖子来源）。
+- reference/ANALYSIS.md — 两篇参考帖子视频的逐帧复刻规格
+  （设计语言：浅灰画布、白卡大圆角、极柔阴影、单一蓝主色、胶囊控件）。
+
+## 使用规则（给 Codex / 其他编码 AI）
+1. 先读 README.md 的场景选型表，按需求选组件，再读该组件小节的
+   安装与最小调用，照抄改参数，不要自己重写同类组件
+   （toast、tooltip 定位、拖拽排序、表格排序、验证码输入等）。
+2. 注意版本坑：react-day-picker v10 新包名 @daypicker/react；
+   embla-carousel v9 方法改名 goToPrev/goToNext（v8 是 scrollPrev）。
+3. headless 库（cmdk、TanStack Table、floating-ui、dnd-kit）只给行为，
+   样式按 reference/ANALYSIS.md 的设计语言自己写。
+4. 做新界面前从 design_skills 里按场景选一个装上并遵循
+   （落地页 taste-skill、仪表盘 no-slop-ui、品牌页 hallmark、
+   动效 emilkowalski/skills、通用审查 impeccable）。
+5. Next.js App Router 里交互组件加 'use client'。
