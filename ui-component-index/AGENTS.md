@@ -101,3 +101,34 @@
   现在/09:00/18:30 快捷，24 小时制；value/onChange、minuteStep、min/max。
   移动端优先原生 input type=time 兜底。
 两者的真交互展示在组件库 Space「输入与选择」组，服务器版 https://113.45.43.119/ui/
+
+## Lumen 动效组件包（@heyyashd，2026-12-28 收录，追加不覆盖）
+来源：https://x.com/heyyashd/status/2137383692872089640（20s 演示视频，
+34 widgets 网格拼贴）；原包 18 个 HTML 文件 + D3motion 动效 skill。
+与同类现有组件并存，选型时按质感取舍：要 iOS 风暖灰画布
+（#efeee9）+ 纯白卡大圆角（~24px）+ 胶囊控件 + 蓝 #0a84ff/绿 #30d158
++ 200–350ms 弹性动效、操作有反馈，用 Lumen 版；要成熟库行为
+（键盘导航/无障碍/虚拟滚动）用前面对应的 React 库。
+18 条（lumen- 前缀，场景 → 核心交互）：
+- lumen-sidebar 侧边导航：Home/Inbox/Projects/Settings，选中浅蓝底蓝字，滑块跟随
+- lumen-view-pagination 视图分页：List/Board/Timeline 分段胶囊 + 页码白圆选中
+- lumen-file-upload 文件上传：虚线拖拽区 + Uploading photos 71% 进度条 + coast.png 完成勾
+- lumen-team-table 团队表格：头像+状态绿签+更新时间，角色轮换
+- lumen-avatars-tags 头像标签：重叠头像组 +2、hover 放大、标签胶囊可删
+- lumen-control-center 控制中心：彩色圆开关 + 亮度/音量竖胶囊滑杆
+- lumen-tint-actions 色调操作：Glass tint 84% 滑杆 + Cancel/Save changes 胶囊按钮
+- lumen-account-otp 账号验证码：Email 输入 + OTP 六格绿数字（528461 式）
+- lumen-quantity-price 数量价格：步进器 − 2 + 与 $43.30 价格逐位滚动
+- lumen-timer 计时器：Timer 02:14:32 三白方块大数字
+- lumen-calendar 日历：January 2027 月历网格，选中蓝圆
+- lumen-photo-carousel 照片轮播：真实照片大圆角 + 白圆箭头 + 圆点指示
+- lumen-photo-stack-like 照片堆叠：倾斜堆叠照片 + Liked 红心胶囊
+- lumen-travel-nav 旅行导航：照片上玻璃底栏 Home/Saved/Trips/Alerts + 搜索圆钮
+- lumen-accordion 手风琴：问题展开弹性高度，单开互斥
+- lumen-cloud-notifications 云与通知：Cloud space 90% 蓝圆环 + 铃铛红角标
+- lumen-action-buttons 操作按钮：Let's go/Published ✓/Done 状态胶囊，危险确认
+- lumen-menu-copy 菜单复制：Menu Rename⌘R/Duplicate⌘D/Copy link⌘L/Delete 红字，复制回执
+复用方式：参考原包 HTML 自组实现（无 npm 包），样式与动效参数照
+reference/LUMEN-ANALYSIS.md 逐卡规格；真交互展示在组件库 Space
+「Lumen 动效组件包」组。D3motion 动效 skill 一并收录：弹性
+200–350ms、hover 高亮跟随、数字滚动、状态变化不许跳变。

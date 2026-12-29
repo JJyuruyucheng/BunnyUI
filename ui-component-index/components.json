@@ -308,6 +308,168 @@
       "install": "无重依赖;精致版自组滚轮列",
       "usage": "触发器(时钟图标+HH:mm)点开时/分双列滚轮居中高亮上下渐隐;步进器微调;快捷 现在/09:00/18:30;value/onChange,minuteStep,min/max",
       "notes": "移动端优先原生 input type=time"
+    },
+    {
+      "name": "lumen-sidebar",
+      "title": "侧边导航（Lumen）",
+      "scenario": "应用侧栏导航",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "选中浅蓝底蓝字,滑块跟随",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-view-pagination",
+      "title": "视图分页（Lumen）",
+      "scenario": "List/Board/Timeline 切换与分页",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "分段胶囊,页码白圆选中",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-file-upload",
+      "title": "文件上传（Lumen）",
+      "scenario": "拖拽上传与进度",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "虚线区,71%进度条,完成勾",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-team-table",
+      "title": "团队表格（Lumen）",
+      "scenario": "成员状态表",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "头像+状态绿签+更新时间",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-avatars-tags",
+      "title": "头像标签（Lumen）",
+      "scenario": "头像组与标签",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "重叠+2,hover放大,标签可删",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-control-center",
+      "title": "控制中心（Lumen）",
+      "scenario": "开关与亮度音量",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "彩色圆开关,竖胶囊滑杆",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-tint-actions",
+      "title": "色调操作（Lumen）",
+      "scenario": "玻璃色调调节",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "84%滑杆,Cancel/Save胶囊",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-account-otp",
+      "title": "账号验证码（Lumen）",
+      "scenario": "邮箱与OTP",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "六格绿数字验证码",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-quantity-price",
+      "title": "数量价格（Lumen）",
+      "scenario": "数量步进与价格",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "步进器,价格逐位滚动",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-timer",
+      "title": "计时器（Lumen）",
+      "scenario": "时分秒计时",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "三白方块大数字",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-calendar",
+      "title": "日历（Lumen）",
+      "scenario": "月历选日",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "选中蓝圆,January 2027式",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-photo-carousel",
+      "title": "照片轮播（Lumen）",
+      "scenario": "照片滑动浏览",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "白圆箭头,圆点指示",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-photo-stack-like",
+      "title": "照片堆叠点赞（Lumen）",
+      "scenario": "堆叠照片卡",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "倾斜堆叠,Liked红心胶囊",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-travel-nav",
+      "title": "旅行导航（Lumen）",
+      "scenario": "照片上玻璃底栏",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "Home/Saved/Trips/Alerts+搜索",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-accordion",
+      "title": "手风琴（Lumen）",
+      "scenario": "FAQ展开",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "弹性高度,单开互斥",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-cloud-notifications",
+      "title": "云与通知（Lumen）",
+      "scenario": "云空间与角标",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "90%蓝圆环,铃铛红角标",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-action-buttons",
+      "title": "操作按钮（Lumen）",
+      "scenario": "状态按钮与危险确认",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "Let's go/Published/Done胶囊",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "lumen-menu-copy",
+      "title": "菜单复制（Lumen）",
+      "scenario": "上下文菜单",
+      "based_on": "@heyyashd Lumen 原包 HTML 自组实现,无 npm 包",
+      "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
+      "usage": "快捷键标注,复制回执,Delete红字",
+      "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
     }
   ],
   "sources": [
@@ -327,6 +489,15 @@
       "url": "https://x.com/maxinspo/status/2136057735317733417",
       "video": "reference/maxinspo.mp4 (1064x718, 35.7s)",
       "contributes": "10 个去 AI 味设计 skill/组件库，iOS Liquid Glass 拼贴效果"
+    },
+    {
+      "id": "heyyashd",
+      "author": "Yash @heyyashd",
+      "title": "One prompt. Just 5-6 minutes. 34 interactive UI widgets",
+      "url": "https://x.com/heyyashd/status/2137383692872089640",
+      "date": "2026-12-28",
+      "video": "reference/heyyashd.mp4 (1440x1080, 20s)",
+      "contributes": "Lumen 动效组件包 18 个文件(34 widgets)+ D3motion 动效 skill"
     }
   ],
   "design_skills": [
@@ -379,6 +550,11 @@
       "repo": "emilkowalski/skills",
       "use_when": "动效打磨（sonner 作者的 design engineering skills）",
       "install": "npx skills@latest add emilkowalski/skills"
+    },
+    {
+      "repo": "D3motion",
+      "use_when": "动效打磨:弹性200-350ms,hover高亮跟随,数字滚动,操作有反馈",
+      "install": "随 Lumen 原包 SKILL.md 收录,无 npm 包"
     }
   ],
   "custom_modules": [
