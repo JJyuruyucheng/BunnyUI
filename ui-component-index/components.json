@@ -470,6 +470,60 @@
       "install": "无;照 reference/LUMEN-ANALYSIS.md 规格自组",
       "usage": "快捷键标注,复制回执,Delete红字",
       "notes": "暖灰画布#efeee9,白卡大圆角,胶囊控件,蓝#0a84ff绿#30d158,弹性200-350ms;与同类现有组件并存不覆盖"
+    },
+    {
+      "name": "segmented-control",
+      "title": "分段控制器（胶囊页签切换）",
+      "scenario": "2-5个互斥选项切换视图/模式/筛选,如效果展示/组件索引/参考来源、往返/单程/多程",
+      "based_on": "原生 HTML/CSS/JS 自组;React 可用 Radix ToggleGroup(type=single)",
+      "install": "无;自组或 npm i @radix-ui/react-toggle-group",
+      "usage": "value/onChange/options;选中胶囊滑块 transform 平滑滑动约250-270ms弹性",
+      "notes": "与页签区别:分段控制器是模式切换控件不是页面导航;与单选组区别:选项并排胶囊呈现。给AI一句话规格:白色圆角胶囊容器里放2-5个选项,选中项黑胶囊底白字,未选中灰字,点击切换下方内容,选中胶囊平滑滑动过去"
+    },
+    {
+      "name": "music-player",
+      "title": "音乐播放器（黑胶双形态）",
+      "scenario": "音乐播放卡:封面/唱片双形态,拖唱片旋转seek,波形进度,切歌",
+      "based_on": "@heyyashd 演示视频逐帧复刻,原生 HTML/CSS/JS 自组;真实播放接 <audio>/WebAudio",
+      "install": "无;照 reference/MUSIC-PLAYER-ANALYSIS.md 规格自组",
+      "usage": "track/playing/progress/onSeek/volume/muted/queue/mode(sequence|shuffle|repeat-one);点封面切唱片形态,拖唱片scrub,48根波形进度,音量滑杆,歌曲列表面板,顺序/随机/单曲循环",
+      "notes": "来源 https://x.com/heyyashd/status/2135928460640125381 ;五首示例歌,封面SVG手绘;黑胶rAF时间戳积分旋转(缓起缓停),切歌预渲染封面层交叉淡入;与 Dynamic Island 音乐小组件并存不覆盖"
+    },
+    {
+      "name": "tunnel-fold-slider",
+      "title": "隧道折叠轮播",
+      "scenario": "卡带横贯凹弧隧道,中央最小最正两侧外翻,边缘条纹色边雾化",
+      "based_on": "HorizonX 演示逐页校准复刻,纯CSS 3D+少量JS位姿公式,零大库",
+      "install": "无;照 reference/HORIZONX-CAROUSELS-ANALYSIS.md 自组",
+      "usage": "images+{count:28,spacing:1.06,speed:1,fold:1,stretch:1,fringe:1,haze:1}",
+      "notes": "来源 https://horizonx.so/tools/tunnel-fold-slider ;最少代码/低配服务器/Codex好调用:images数组+options,动画transform/opacity,rAF离屏停"
+    },
+    {
+      "name": "spiral-flux",
+      "title": "螺旋流光轮播",
+      "scenario": "10张横卡斜螺旋盘旋,边缘弯成弧面薄片",
+      "based_on": "HorizonX 演示逐页校准复刻,纯CSS 3D+少量JS位姿公式,零大库",
+      "install": "无;照 reference/HORIZONX-CAROUSELS-ANALYSIS.md 自组",
+      "usage": "images+{count:10,cardArc:47,aspect:'5:3',turnSpacing:3.6,depth:4.7,tilt:0.3}",
+      "notes": "来源 https://horizonx.so/tools/spiral-flux ;最少代码/低配服务器/Codex好调用:images数组+options,动画transform/opacity,rAF离屏停"
+    },
+    {
+      "name": "twist-band",
+      "title": "扭转缎带轮播",
+      "scenario": "12张方卡波浪椭圆环带,缎面高光软影",
+      "based_on": "HorizonX 演示逐页校准复刻,纯CSS 3D+少量JS位姿公式,零大库",
+      "install": "无;照 reference/HORIZONX-CAROUSELS-ANALYSIS.md 自组",
+      "usage": "images+{count:12,tilt:0.38}",
+      "notes": "来源 https://horizonx.so/tools/twist-band ;最少代码/低配服务器/Codex好调用:images数组+options,动画transform/opacity,rAF离屏停"
+    },
+    {
+      "name": "orbit-deck",
+      "title": "轨道三卡轮播",
+      "scenario": "三张大圆角卡中一侧退,信息卡渐变旋转发光,胶囊分页点",
+      "based_on": "HorizonX 演示逐页校准复刻,纯CSS 3D+少量JS位姿公式,零大库",
+      "install": "无;照 reference/HORIZONX-CAROUSELS-ANALYSIS.md 自组",
+      "usage": "images+{autoplay:2000,radius:70}",
+      "notes": "来源 https://horizonx.so/tools/orbit-deck ;最少代码/低配服务器/Codex好调用:images数组+options,动画transform/opacity,rAF离屏停"
     }
   ],
   "sources": [

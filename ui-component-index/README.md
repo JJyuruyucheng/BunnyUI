@@ -690,3 +690,21 @@ https://x.com/maxinspo/status/2136057735317733417
 reference/LUMEN-ANALYSIS.md 逐卡规格；真交互展示在组件库 Space
 「Lumen 动效组件包」组。D3motion 动效 skill 一并收录：弹性
 200–350ms、hover 高亮跟随、数字滚动、状态变化不许跳变。
+
+## segmented-control 分段控制器（胶囊页签切换）
+
+- 场景：2-5 个互斥选项切换视图/模式/筛选（效果展示/组件索引/参考来源、往返/单程/多程）。
+- 实现：原生 HTML/CSS/JS 自组即可；React 可用 Radix ToggleGroup（type=single）。接口 value/onChange/options。
+- 规格：白色圆角胶囊容器，选中项黑胶囊底白字、未选中灰字，选中胶囊约 250-270ms 弹性平滑滑动，点击切换下方内容。
+- 区别：是模式切换控件不是页面导航（页签）；选项并排胶囊呈现（单选组）。
+
+## music-player 音乐播放器（黑胶双形态）
+
+- 场景：音乐播放卡，封面/唱片双形态切换、拖唱片旋转 seek、48 根波形进度、切歌交叉淡入。
+- 实现：原生 HTML/CSS/JS 自组，规格见 reference/MUSIC-PLAYER-ANALYSIS.md；真实播放接 <audio>/WebAudio。接口 track/playing/progress/onSeek。
+- 来源：@heyyashd https://x.com/heyyashd/status/2135928460640125381 ；与 Dynamic Island 音乐小组件并存。
+
+## HorizonX 四轮播（tunnel-fold-slider / spiral-flux / twist-band / orbit-deck）
+
+- 隧道折叠/螺旋流光/扭转缎带/轨道三卡，规格与位姿公式见 reference/HORIZONX-CAROUSELS-ANALYSIS.md。
+- 实现纪律：最少代码最好效果，纯 CSS 3D+少量 JS、零大库、transform/opacity、rAF 离屏停；调用=images 数组+options（参数默认值见 components.json）。
