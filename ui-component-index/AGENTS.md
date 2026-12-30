@@ -146,7 +146,9 @@ reference/LUMEN-ANALYSIS.md 逐卡规格；真交互展示在组件库 Space
 - 实现：原生 HTML/CSS/JS 自组，规格见 reference/MUSIC-PLAYER-ANALYSIS.md；真实播放接 <audio>/WebAudio。接口 track/playing/progress/onSeek。
 - 来源：@heyyashd https://x.com/heyyashd/status/2135928460640125381 ；与 Dynamic Island 音乐小组件并存。
 
-## HorizonX 四轮播（tunnel-fold-slider / spiral-flux / twist-band / orbit-deck）
+## HorizonX 五轮播（tunnel-fold-slider / spiral-flux / twist-band / orbit-deck / dial-carousel）
 
-- 隧道折叠/螺旋流光/扭转缎带/轨道三卡，规格与位姿公式见 reference/HORIZONX-CAROUSELS-ANALYSIS.md。
+- 隧道折叠/螺旋流光/扭转缎带/轨道三卡/光圈表盘，规格与位姿公式见 reference/HORIZONX-CAROUSELS-ANALYSIS.md。
 - 实现纪律：最少代码最好效果，纯 CSS 3D+少量 JS、零大库、transform/opacity、rAF 离屏停；调用=images 数组+options（参数默认值见 components.json）。
+- dial-carousel 光圈表盘轮播：16 张方卡沿大圆弧排布（步进角 18°、邻卡 62%、Wheel radius 2.9×），近黑 #070707 舞台+主卡主色 Ambient glow，刻度环每档长刻度+两位数字同步走、固定小白圆点指针，逐档吸附无过冲，自动 4.2s/档，点中央开灯箱、点侧卡整盘转过去、滚轮无反应。最小调用 `dialCarousel(el, { images, step:18, autoplay:4200 })`，其余参数见 components.json。
+- 原版/线上双模式：线上模式为朝夕真实照片，只进 Space 与服务器完整版，照片不进公开仓库。

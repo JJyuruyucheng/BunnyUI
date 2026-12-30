@@ -524,6 +524,15 @@
       "install": "无;照 reference/HORIZONX-CAROUSELS-ANALYSIS.md 自组",
       "usage": "images+{autoplay:2000,radius:70}",
       "notes": "来源 https://horizonx.so/tools/orbit-deck ;最少代码/低配服务器/Codex好调用:images数组+options,动画transform/opacity,rAF离屏停"
+    },
+    {
+      "name": "dial-carousel",
+      "title": "光圈表盘轮播",
+      "scenario": "像镜头光圈环拨动的表盘轮播:16张方卡沿大圆弧排布,中央正对放大,刻度环同步走,逐档吸附",
+      "based_on": "HorizonX 演示实测校准复刻,纯CSS transform+少量JS位姿公式,零大库;规格见 reference/HORIZONX-CAROUSELS-ANALYSIS.md Dial 章",
+      "install": "无;照 reference/HORIZONX-CAROUSELS-ANALYSIS.md 自组",
+      "usage": "dialCarousel(el,{images,count:16,step:18,cardSize:'60%',neighbour:0.62,wheelRadius:2.9,corners:6,ticks:true,numbers:true,autoplay:4200,photoPan:true,background:'#070707',ambientGlow:true})",
+      "notes": "来源 https://horizonx.so/tools/dial-carousel ;近黑舞台+主卡主色Ambient glow光晕随卡变色;±1邻卡62%低55px外倾18°,±2倾36°沉暗;刻度环每档长刻度+两位数字沿切线、档间3短刻度、固定小白圆点指针;左下大序号/16+标题,右下圆形播放按钮带进度弧;悬浮中央Photo pan框内微平移,点中央开灯箱Esc关,点侧卡整盘转过去,拖拽只水平弹簧滞后松手吸附无过冲,滚轮无反应,自动4.2s/档悬浮不暂停手动后计时重置。原版/线上双模式:线上为朝夕真实照片,照片只进Space与服务器完整版,不进公开仓库。最少代码/低配服务器/Codex好调用:images数组+options,动画transform/opacity,rAF离屏停"
     }
   ],
   "sources": [
